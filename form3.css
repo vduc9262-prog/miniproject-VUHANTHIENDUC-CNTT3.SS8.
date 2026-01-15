@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#fff7ed;
+    font-family:  "Poppins", sans-serif;
+}
+.container{
+    background-color: #fde68a;
+    color: brown;
+    padding: 30px;
+    text-align: center;
+}
+h1{
+    font-weight: 700;
+}
+.lienket{
+    background-color:#fed7aa ;
+    text-align: center;
+    padding: 15px;
+}
+a{
+    color: #78350f;
+    text-decoration: none;
+    padding: 8px;
+}
+a:hover{
+   background-color: red;
+   color: white;
+   padding: 10px;
+   transition: all 0.2s;
+   border-radius: 4px;
+}
+h2{
+    color: #78350f;
+    text-align: center;
+    padding: 40px;
+}
+.hero{
+    background-color: #ffffff;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.hero img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+.hero span {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+}
+section{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    object-fit: cover;
+    object-position:center ;
+    width: 100%;
+    padding: px;
+}
+.hero:hover {
+    transform: translateY(-10px) ;
+    background-color: #fffbeb;
+}
+
+footer{
+    background-color: #78350f;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
